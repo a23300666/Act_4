@@ -1,0 +1,47 @@
+.container{
+    background-color: #40403f;
+    padding: 25px;
+    border-radius: 15px;
+    margin:auto;
+    width: fit-content;
+}
+@font-face {
+    font-family: 'digital-7';
+    src: url('digital-7.ttf') ;
+}
+#display{
+    background-color: #1f5200;
+    color: #47b503;
+    font-family: 'digital-7';
+    font-size: 30px;
+
+}
+.button{
+    padding: 20px;
+    margin: 0 3px;
+    border: px solid black;
+    border-radius: 30px;
+    cursor: pointer;
+    width: 60PX;
+    transition: all 0.1s ease;
+    cursor: pointer;
+}
+button:hover{
+    border-radius: 20px;
+    transform: scale(1.1);
+    background-color: rgb(212, 211, 211);
+    
+}
+.fila{
+    margin: 9px 0;
+}
+
+.fila input{
+    font-size: 20px;
+    margin: 0;
+    padding: 10px 38px;
+    border: 2px solid black;
+    border-radius: 5px;
+    width: 205PX;
+
+}

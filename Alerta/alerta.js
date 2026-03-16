@@ -1,0 +1,1 @@
+function alerta() {alert("pa que me tocas!");}
